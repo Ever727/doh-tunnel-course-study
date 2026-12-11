@@ -2294,8 +2294,8 @@
       "sha256": "ad24b2fb5873c1f73db85e3d063ef2a365ba6bce2b22e27b61670e1956efd3e1"
     },
     "docs/FILE_GUIDE.md": {
-      "bytes": 3618,
-      "sha256": "21765f9d72b8f5255b806e89a1099aeb85dd11ae36cac367765814b83474657c"
+      "bytes": 3612,
+      "sha256": "e4718375609607030eb322d2e8fc5695238dade4e5f5d21d3a52bf4d94d324f0"
     },
     "docs/REPRODUCING.md": {
       "bytes": 3882,
@@ -6714,8 +6714,8 @@
       "sha256": "00ead546596ed7cbf13a1579748e1935cc3724685298651ae45feb57dfb1c3b6"
     },
     "metadata/file_inventory.tsv": {
-      "bytes": 527488,
-      "sha256": "2e6fe99670eb1e7bd186d7e8c25efe7f41979f8150e4913838b70aae54e87bc0"
+      "bytes": 527482,
+      "sha256": "a585a7b46185916b5e8202d9ed8d1a89abd58032afc6b1247b5675bf0a4ce281"
     },
     "metadata/organizing_binary_verification.json": {
       "bytes": 1204,
@@ -6738,8 +6738,8 @@
       "sha256": "55e0893015e044551d9f1bd0b6018b1d4eceb362ba8e6c5dd304cf750f8d5742"
     },
     "metadata/release_assets.json": {
-      "bytes": 712,
-      "sha256": "891c397b825f3c26769a041109ea41f6a0b8a43e7aee377d065053127d614766"
+      "bytes": 768,
+      "sha256": "cbd5fa57feac62edb6f4369358dab46617e1f671aeeae8e7964b8cbb152c4a7f"
     },
     "references/ada_elsevier.xml": {
       "bytes": 1846,

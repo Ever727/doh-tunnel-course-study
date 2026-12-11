@@ -1,9 +1,10 @@
 [
   {
-    "name": "DoH课程研究_更新实验包.zip",
+    "name": "doh-course-study-20261201.zip",
     "bytes": 132744248,
     "sha256": "0cf1e3ba642ca078d3fe816ce938e911ddf6578b4622a927b09203b30b7bd093",
-    "description": "2026-12-01 已核验的原离线交付包"
+    "description": "2026-12-01 已核验的原离线交付包",
+    "source_filename": "DoH课程研究_更新实验包.zip"
   },
   {
     "name": "hkd_complete.zip",

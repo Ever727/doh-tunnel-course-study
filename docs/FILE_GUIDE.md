@@ -22,7 +22,7 @@
 | `archive/early_experiments/` | 小样本、初步划分、中断或被替代的试验；不计入 332 组正式配置 |
 | `authoring/` | 原报告/PPT 生成素材；保留原工作区路径和原工具依赖，属于写作过程存档 |
 | `references/` | TGM 的开放全文和已保存的 Ada 材料获取证据；不是声称新增获得了 Ada 全文 |
-| Release：`DoH课程研究_更新实验包.zip` | 2026-12-01 原交付包的冻结副本；其中旧报告属于历史材料，仓库中的总报告为当前入口 |
+| Release：`doh-course-study-20261201.zip` | 2026-12-01 原交付包的冻结副本；其中旧报告属于历史材料，仓库中的总报告为当前入口 |
 | Release：`hkd_complete.zip` | 作者提供的完整 HKD 原始 ZIP；逐小时 PCAP 与整段 PCAP 有重复关系 |
 | Release：`external-source-materials.zip` | 外部统计特征重建输入：DNS.SB 压缩档案的前 256 MiB、HKD 预处理原表、提取源码及版本快照 |
 
