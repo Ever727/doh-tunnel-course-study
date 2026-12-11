@@ -1,0 +1,52 @@
+{
+  "hkd": {
+    "rows": 124906,
+    "class_counts": {
+      "1": 105160,
+      "0": 19746
+    },
+    "unique_tunnel_vectors": 5258,
+    "sha256": "75ab5aea2192cbaf7d94181b41f0cb8d855cd062c5598f7203bf137854962fa6",
+    "source": "https://github.com/soreettihussein/Stacked-ensemble-meta-learning-IDS-for-DoH-network-traffic/blob/main/HKD-DoH-IDS/hkddoh.csv",
+    "repository_revision": "39470c4f354ff252857c3b353a12561f60cfe0fd"
+  },
+  "dohgen": {
+    "member": "DoH-Gen-C-DDD/data/generated/pcap/chrome/dnssb/0_chrome_dnssb.pcap",
+    "full_member_bytes": 3843861600,
+    "downloaded_compressed_bytes": 268435456,
+    "archive_prefix_sha256": "0f4e14645d30cd1262329f1ba0b3317781c5b8ee39b4b56f741824e20332467b",
+    "pcap_bytes": 289932228,
+    "pcap_packets": 313555,
+    "first_packet_epoch": 1630395603.942984,
+    "last_packet_epoch": 1630397366.124781,
+    "capture_duration_seconds": 1762.1817967891693,
+    "doh_flows_before_end_filter": 219,
+    "retained_unique_finite_flows": 201,
+    "excluded_nonfinite": 0,
+    "retained_end_cutoff_seconds": 120,
+    "endpoint": "185.222.222.222",
+    "sni": "doh.dns.sb",
+    "source": "https://zenodo.org/records/5957677",
+    "lyzer_files": {
+      "meter/flow_session.py": "989151fa531f67f73f4cb936d459125e9eed638f264bb904f96097a188041d86",
+      "meter/constants.py": "6cbe44d91da748d6b91933b98e220faf8d1ad644c08c3071daf602a0ac95a76d",
+      "meter/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "meter/flow.py": "3f3ff1460caaf34c4c67183af4f0b36a756327fdf011ec0544e903d2b2096471",
+      "meter/utils.py": "4505354aa0b4a4911b4b63518138cff4459ccd4f6aa131aa4e991bd2a1bfb2ba",
+      "meter/dohlyzer.py": "721d89ce404cda886ea2992eb1c01d08e65740dfaf2f4e119bc65eb9c0bc06d8",
+      "meter/clump_aggregator.py": "1a6ef9886c7ac821f25ea1dcfe3cab752ea8a5a4e9d4109489f2eae381f9b9ec",
+      "meter/features/packet_length.py": "da952484eef1ddeaaa45fece26084e697a61c76ebe789d41a70643af97c60030",
+      "meter/features/response_time.py": "45055c8c6cc514766b203feeb08698dc2e6b205b9e9faa52599ab866e8ea666e",
+      "meter/features/flow_bytes.py": "7f99e0b82c3fd40e12dc8a98c86ca20cd0d23053e70b3648cf841d22d06fbc3f",
+      "meter/features/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "meter/features/packet_time.py": "dadedd4dc32f696eca98b5562e36095fe25954c47496cdf078d8fd253e4735cc",
+      "meter/time_series/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "meter/time_series/processor.py": "75fa535eff05dc0b4f373eab01e67d6c54072ef787fc2c1e55bc1de3c8f04fec",
+      "meter/time_series/flow_clumps.py": "3d5db1111c0a5b7d77ef5080cb02597242cf506b05a413d9abd7f714fcdde5cc",
+      "meter/features/context/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "meter/features/context/packet_flow_key.py": "127b748243be103f83a54d36c4da7b996b1d8fbeb909a179ccd9c62d2bae5ca9",
+      "meter/features/context/packet_direction.py": "ef5057741bc48887a979de9132cf2f89409758f2b4d8a6a4210f28526c1b8e51"
+    },
+    "lyzer_git_revision": "86bd1dc970b919a04f12eeda679893beee32ec8d"
+  }
+}

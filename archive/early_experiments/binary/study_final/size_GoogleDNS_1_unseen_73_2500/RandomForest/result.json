@@ -1,0 +1,79 @@
+{
+  "experiment": "size",
+  "target": "Google DNS",
+  "fold": 1,
+  "setting": "unseen",
+  "seed": 73,
+  "train_per_class": 2500,
+  "model": "RandomForest",
+  "train_rows": 5000,
+  "validation_rows": 5000,
+  "test_rows": 5009,
+  "test_benign": 1297,
+  "test_tunnel": 3712,
+  "threshold": 0.74,
+  "train_days": [
+    "2019-12-13",
+    "2019-12-20",
+    "2020-01-12",
+    "2020-01-13",
+    "2020-01-14",
+    "2020-03-20",
+    "2020-03-21",
+    "2020-03-22",
+    "2020-03-23",
+    "2020-03-24",
+    "2020-03-25",
+    "2020-03-26",
+    "2020-03-27",
+    "2020-03-28",
+    "2020-03-29",
+    "2020-03-30",
+    "2020-03-31",
+    "2020-04-01"
+  ],
+  "validation_days": [
+    "2019-12-19",
+    "2020-03-19"
+  ],
+  "test_days": [
+    "2019-12-10",
+    "2020-03-18"
+  ],
+  "train_target_per_class": {},
+  "train_seconds": 0.7292370410286821,
+  "predict_seconds": 0.03622741700382903,
+  "fixed": {
+    "tn": 1279,
+    "fp": 18,
+    "fn": 1206,
+    "tp": 2506,
+    "macro_f1": 0.740041023463155,
+    "tunnel_recall": 0.6751077586206896,
+    "benign_fpr": 0.013878180416345412,
+    "average_precision": 0.995234685166298,
+    "roc_auc": 0.9893824110015154
+  },
+  "calibrated": {
+    "tn": 1297,
+    "fp": 0,
+    "fn": 2831,
+    "tp": 881,
+    "macro_f1": 0.43089197044992333,
+    "tunnel_recall": 0.23733836206896552,
+    "benign_fpr": 0.0,
+    "average_precision": 0.995234685166298,
+    "roc_auc": 0.9893824110015154
+  },
+  "validation": {
+    "tn": 2496,
+    "fp": 4,
+    "fn": 1,
+    "tp": 2499,
+    "macro_f1": 0.9989999996399999,
+    "tunnel_recall": 0.9996,
+    "benign_fpr": 0.0016,
+    "average_precision": 0.9999805572230043,
+    "roc_auc": 0.99998096
+  }
+}

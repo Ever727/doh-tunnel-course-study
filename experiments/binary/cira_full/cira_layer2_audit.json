@@ -1,0 +1,127 @@
+{
+  "layer_2_rows": 269643,
+  "class_counts": {
+    "Malicious": 249836,
+    "Benign": 19807
+  },
+  "duplicate_full_rows": 0,
+  "no_resolver_match": 0,
+  "both_endpoints_match": 0,
+  "rows_with_conflicting_equal_features": 341,
+  "collapsed_equal_features": 478,
+  "mapped_by_resolver_and_label": {
+    "AdGuard": {
+      "Benign": 2920,
+      "Malicious": 22224
+    },
+    "Cloudflare": {
+      "Benign": 1880,
+      "Malicious": 29346
+    },
+    "Google DNS": {
+      "Benign": 12012,
+      "Malicious": 41574
+    },
+    "Quad9": {
+      "Benign": 2995,
+      "Malicious": 156692
+    }
+  },
+  "unique_by_resolver_and_label": {
+    "AdGuard": {
+      "Benign": 2717,
+      "Malicious": 22173
+    },
+    "Cloudflare": {
+      "Benign": 1666,
+      "Malicious": 29301
+    },
+    "Google DNS": {
+      "Benign": 11748,
+      "Malicious": 41549
+    },
+    "Quad9": {
+      "Benign": 2984,
+      "Malicious": 156686
+    }
+  },
+  "mapped_by_resolver_and_origin": {
+    "AdGuard": {
+      "Chrome": 333,
+      "Firefox": 2587,
+      "dns2tcp": 5457,
+      "dnscat2": 5429,
+      "iodine": 11338
+    },
+    "Cloudflare": {
+      "Chrome": 519,
+      "Firefox": 1361,
+      "dns2tcp": 6034,
+      "dnscat2": 9233,
+      "iodine": 14079
+    },
+    "Google DNS": {
+      "Chrome": 546,
+      "Firefox": 11466,
+      "dns2tcp": 17429,
+      "dnscat2": 11957,
+      "iodine": 12188
+    },
+    "Quad9": {
+      "Chrome": 2136,
+      "Firefox": 859,
+      "dns2tcp": 138566,
+      "dnscat2": 9151,
+      "iodine": 8975
+    }
+  },
+  "mapped_days_by_resolver_and_label": {
+    "AdGuard": {
+      "Benign": 3,
+      "Malicious": 9
+    },
+    "Cloudflare": {
+      "Benign": 7,
+      "Malicious": 9
+    },
+    "Google DNS": {
+      "Benign": 11,
+      "Malicious": 9
+    },
+    "Quad9": {
+      "Benign": 4,
+      "Malicious": 9
+    }
+  },
+  "days_shared_by_both_labels": 0,
+  "missing_capture_day": 0,
+  "top_unmatched_destination_ips": {},
+  "archive_sha256": "a64c36e7de5d9a9f12341a33b510a76a1808a7acc42241a9152e5b19510fbc21",
+  "members": [
+    {
+      "member": "benign-csvs/benign-chrome.csv",
+      "source_rows": 545464,
+      "doh_rows": 3534
+    },
+    {
+      "member": "benign-csvs/benign-firefox.csv",
+      "source_rows": 371836,
+      "doh_rows": 16273
+    },
+    {
+      "member": "malic-csvs/mal-dns2tcp.csv",
+      "source_rows": 167517,
+      "doh_rows": 167486
+    },
+    {
+      "member": "malic-csvs/mal-dnscat2.csv",
+      "source_rows": 35854,
+      "doh_rows": 35770
+    },
+    {
+      "member": "malic-csvs/mal-iodine.csv",
+      "source_rows": 46598,
+      "doh_rows": 46580
+    }
+  ]
+}

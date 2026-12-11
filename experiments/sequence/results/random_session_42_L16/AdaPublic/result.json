@@ -1,0 +1,328 @@
+{
+  "model": "AdaPublic",
+  "protocol": "random_session",
+  "seed": 42,
+  "length": 16,
+  "train_seconds": 7.100717750028707,
+  "train_counts": [
+    672,
+    81,
+    46
+  ],
+  "validation_counts": [
+    224,
+    27,
+    16
+  ],
+  "test_counts": [
+    224,
+    27,
+    16
+  ],
+  "test": {
+    "accuracy": 0.9962546816479401,
+    "macro_f1": 0.9885049213305553,
+    "weighted_f1": 0.9961984440205546,
+    "per_class_recall": [
+      1.0,
+      1.0,
+      0.9375
+    ],
+    "confusion_matrix": [
+      [
+        224,
+        0,
+        0
+      ],
+      [
+        0,
+        27,
+        0
+      ],
+      [
+        1,
+        0,
+        15
+      ]
+    ]
+  },
+  "validation": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "weighted_f1": 1.0,
+    "per_class_recall": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "confusion_matrix": [
+      [
+        224,
+        0,
+        0
+      ],
+      [
+        0,
+        27,
+        0
+      ],
+      [
+        0,
+        0,
+        16
+      ]
+    ]
+  },
+  "training": {
+    "history": [
+      {
+        "epoch": 1,
+        "loss": 1.0334971198749183,
+        "validation_macro_f1": 0.3041412084181942
+      },
+      {
+        "epoch": 2,
+        "loss": 0.9023990596787951,
+        "validation_macro_f1": 0.3041412084181942
+      },
+      {
+        "epoch": 3,
+        "loss": 0.8420703322329419,
+        "validation_macro_f1": 0.3041412084181942
+      },
+      {
+        "epoch": 4,
+        "loss": 0.7930052799635446,
+        "validation_macro_f1": 0.3041412084181942
+      },
+      {
+        "epoch": 5,
+        "loss": 0.7562849421674229,
+        "validation_macro_f1": 0.3041412084181942
+      },
+      {
+        "epoch": 6,
+        "loss": 0.7183577200498091,
+        "validation_macro_f1": 0.3041412084181942
+      },
+      {
+        "epoch": 7,
+        "loss": 0.6871523534848782,
+        "validation_macro_f1": 0.3041412084181942
+      },
+      {
+        "epoch": 8,
+        "loss": 0.6553042240077175,
+        "validation_macro_f1": 0.5518207282913165
+      },
+      {
+        "epoch": 9,
+        "loss": 0.6248607158064097,
+        "validation_macro_f1": 0.6093971631205674
+      },
+      {
+        "epoch": 10,
+        "loss": 0.5955431206951451,
+        "validation_macro_f1": 0.6481909785622507
+      },
+      {
+        "epoch": 11,
+        "loss": 0.5686302574092664,
+        "validation_macro_f1": 0.6551724137931035
+      },
+      {
+        "epoch": 12,
+        "loss": 0.542904694775616,
+        "validation_macro_f1": 0.6551724137931035
+      },
+      {
+        "epoch": 13,
+        "loss": 0.5182002439666004,
+        "validation_macro_f1": 0.6551724137931035
+      },
+      {
+        "epoch": 14,
+        "loss": 0.4946790582993451,
+        "validation_macro_f1": 0.9494310998735777
+      },
+      {
+        "epoch": 15,
+        "loss": 0.47230439110005157,
+        "validation_macro_f1": 0.9885049213305553
+      },
+      {
+        "epoch": 16,
+        "loss": 0.45145345192976083,
+        "validation_macro_f1": 0.9885049213305553
+      },
+      {
+        "epoch": 17,
+        "loss": 0.4312371617936073,
+        "validation_macro_f1": 1.0
+      },
+      {
+        "epoch": 18,
+        "loss": 0.41233869044294347,
+        "validation_macro_f1": 1.0
+      },
+      {
+        "epoch": 19,
+        "loss": 0.3942117347884387,
+        "validation_macro_f1": 1.0
+      },
+      {
+        "epoch": 20,
+        "loss": 0.3777460111246837,
+        "validation_macro_f1": 1.0
+      },
+      {
+        "epoch": 21,
+        "loss": 0.3616572044071775,
+        "validation_macro_f1": 1.0
+      },
+      {
+        "epoch": 22,
+        "loss": 0.3468606639117264,
+        "validation_macro_f1": 1.0
+      },
+      {
+        "epoch": 23,
+        "loss": 0.33288381346623797,
+        "validation_macro_f1": 1.0
+      },
+      {
+        "epoch": 24,
+        "loss": 0.3198915862843152,
+        "validation_macro_f1": 1.0
+      },
+      {
+        "epoch": 25,
+        "loss": 0.30760636793284,
+        "validation_macro_f1": 1.0
+      },
+      {
+        "epoch": 26,
+        "loss": 0.2957552503211627,
+        "validation_macro_f1": 1.0
+      },
+      {
+        "epoch": 27,
+        "loss": 0.2848417235256286,
+        "validation_macro_f1": 1.0
+      }
+    ],
+    "selected_epoch": 17,
+    "scaling": {
+      "time_mean": 0.01476105023175478,
+      "time_std": 0.021930068731307983,
+      "stats_mean": [
+        0.31804903929597933,
+        0.35496943752635646,
+        363.9433842343133,
+        340.5939041676059,
+        99.82443498679656,
+        75.03059380377996,
+        841.7210739964355,
+        153.69526870221867
+      ],
+      "stats_scale": [
+        0.4066120138962073,
+        0.3283113382465751,
+        201.42277728832892,
+        227.68620083488565,
+        14.313891775140114,
+        14.461711796520303,
+        708.0433579265626,
+        56.909205692431506
+      ]
+    },
+    "parameters": 1254211
+  },
+  "adaptation": {
+    "frozen": {
+      "accuracy": 0.995850622406639,
+      "macro_f1": 0.9876786172670489,
+      "weighted_f1": 0.995784229524808,
+      "per_class_recall": [
+        1.0,
+        1.0,
+        0.9333333333333333
+      ],
+      "confusion_matrix": [
+        [
+          201,
+          0,
+          0
+        ],
+        [
+          0,
+          25,
+          0
+        ],
+        [
+          1,
+          0,
+          14
+        ]
+      ],
+      "updates": 0
+    },
+    "online0": {
+      "accuracy": 0.995850622406639,
+      "macro_f1": 0.9876786172670489,
+      "weighted_f1": 0.995784229524808,
+      "per_class_recall": [
+        1.0,
+        1.0,
+        0.9333333333333333
+      ],
+      "confusion_matrix": [
+        [
+          201,
+          0,
+          0
+        ],
+        [
+          0,
+          25,
+          0
+        ],
+        [
+          1,
+          0,
+          14
+        ]
+      ],
+      "updates": 241
+    },
+    "online10": {
+      "accuracy": 0.995850622406639,
+      "macro_f1": 0.9876786172670489,
+      "weighted_f1": 0.995784229524808,
+      "per_class_recall": [
+        1.0,
+        1.0,
+        0.9333333333333333
+      ],
+      "confusion_matrix": [
+        [
+          201,
+          0,
+          0
+        ],
+        [
+          0,
+          25,
+          0
+        ],
+        [
+          1,
+          0,
+          14
+        ]
+      ],
+      "updates": 237
+    }
+  },
+  "adaptation_warning": "Self-built public-description prototype; not original AdaDoHTool loss or resolver experiment"
+}

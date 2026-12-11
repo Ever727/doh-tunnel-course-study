@@ -1,0 +1,68 @@
+{
+  "files": {
+    "run_sequences.py": "7d37e99461b5834b9d4b30445970d94dcea5f276574f72d183dba81b951dad70",
+    "sequence_models.py": "8632f71a1902ede17f200cd43fca71ffec9fe62c02a8a704be1691830f514444",
+    "extract_sequences.py": "b1a2e3360d736316c41eb7232c3388d1b0e964773571e9c61259530c6c44d478",
+    "sequences.npz": "af13d601efafaadd60b7e7a8d56c110bbd208ba3eb98a30cb920309dd247797b",
+    "sessions.csv": "94230d8ed2602e566ca57b517d6c656bd549ac06fe9766c31b15a747f81cf2e3"
+  },
+  "configuration": {
+    "tgm": {
+      "sequence_length": 16,
+      "transformer_layers": 4,
+      "embedding": 64,
+      "heads": 4,
+      "feed_forward": 256,
+      "gru_layers": 2,
+      "gru_hidden": 128,
+      "statistical_hidden": 64,
+      "fusion": "project GRU to 64; additive attention over three 64D branches",
+      "dropout": 0.5,
+      "batch_size": 256,
+      "epochs_max": 100,
+      "patience": 10,
+      "adam_lr": 0.001,
+      "label_smoothing": 0.1,
+      "selection": "validation macro F1; earliest checkpoint on ties",
+      "length_scaling": "IP total length / 1500",
+      "time_scaling": "log1p seconds, training z-score",
+      "statistics_scaling": "training z-score"
+    },
+    "ada_public": {
+      "status": "public-description-inspired prototype, NOT full paper replication",
+      "input": "client-to-server TLS outer application-record lengths, first 32, zero padded",
+      "embedding_dim": 64,
+      "embedding": "supervised learned embedding, not verified original word2vec",
+      "kernels": [
+        3,
+        4,
+        5
+      ],
+      "channels": 64,
+      "feature_dim": 128,
+      "dropout": 0.5,
+      "epochs_max": 100,
+      "batch_size": 256,
+      "patience": 10,
+      "adam_lr": 0.001,
+      "neighbor_loss": "batch supervised soft-neighbor NLL",
+      "neighbor_loss_weight": 0.1,
+      "neighbor_temperature": 0.1,
+      "knn_k": 5,
+      "knn_temperature": 0.1,
+      "memory_capacity": 1024,
+      "update_confidence": 0.9,
+      "update_order": "predict before optional insertion",
+      "replacement": "FIFO",
+      "backbone_updates_at_test": false
+    }
+  },
+  "torch": "2.15.0",
+  "numpy": "2.5.4",
+  "labels": [
+    "dnstt",
+    "tcp-over-dns",
+    "tuns"
+  ],
+  "note": "HKD tool classification, not resolver holdout or benign/tunnel detection"
+}

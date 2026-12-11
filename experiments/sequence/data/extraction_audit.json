@@ -1,0 +1,46 @@
+{
+  "by_tool": {
+    "dnstt": {
+      "tcp_packets": 1494875,
+      "retained": 1120,
+      "nonmonotonic": 30,
+      "no_close": 2,
+      "syn_connections": 1152
+    },
+    "tcp-over-dns": {
+      "tcp_packets": 413867,
+      "without_initial_syn_packets": 5,
+      "retained": 135,
+      "no_close": 3,
+      "syn_connections": 138
+    },
+    "tuns": {
+      "tcp_packets": 307519,
+      "retained": 78,
+      "no_close": 2,
+      "syn_connections": 80
+    }
+  },
+  "retained_rows": 1333,
+  "conflicting_rows": 0,
+  "identical_input_rows_removed": 0,
+  "stats": [
+    "down_iat_mean",
+    "up_iat_std",
+    "down_length_mean",
+    "down_length_std",
+    "up_length_mean",
+    "up_length_std",
+    "down_burst_bytes_std",
+    "up_burst_bytes_std"
+  ],
+  "rules": {
+    "unit": "TCP connection from SYN through FIN/RST; no fixed-window pseudo-sessions",
+    "packet_length": "IPv4 total length; all captured TCP packets including handshake and retransmissions",
+    "time": "seconds from first packet",
+    "direction": "client to 443 is 1, reverse is 0",
+    "statistics": "whole-session directional IAT and IP lengths; bursts are consecutive packets with same direction",
+    "tls": "TCP reassembly with overlap/gap checks; TLS outer content_type 23 records, no payload decryption",
+    "TLS13_limit": "encrypted handshake records may use outer type 23; cannot remove them without keys"
+  }
+}

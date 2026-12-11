@@ -1,0 +1,136 @@
+model,setting,target_resolver,seed,train_benign,train_tunnel,test_benign,test_tunnel,target_benign_in_train,target_tunnel_in_train,tn,fp,fn,tp,tunnel_f1,tunnel_recall,benign_false_positive_rate,average_precision,fit_and_predict_seconds,selected_features_or_detectors
+LogisticRegression,mixed,All scored resolvers,42,224,240,55,59,0,0,43,12,4,55,0.873015873015873,0.9322033898305084,0.21818181818181817,0.9183854179730565,0.02291541686281562,
+RandomForest,mixed,All scored resolvers,42,224,240,55,59,0,0,55,0,1,58,0.9914529914529915,0.9830508474576272,0.0,0.9967494775946135,0.055640249978750944,
+XGBoost,mixed,All scored resolvers,42,224,240,55,59,0,0,55,0,2,57,0.9827586206896551,0.9661016949152542,0.0,0.9965643609711407,0.045244207605719566,
+PLOS_RFE_XGB,mixed,All scored resolvers,42,224,240,55,59,0,0,55,0,2,57,0.9827586206896551,0.9661016949152542,0.0,0.99603786044464,0.09496729075908661,Duration|FlowBytesSent|FlowBytesReceived|PacketLengthVariance|PacketLengthMean|PacketLengthMedian|PacketLengthMode|PacketLengthSkewFromMode|PacketLengthCoefficientofVariation|PacketTimeVariance|PacketTimeMean|PacketTimeSkewFromMode|ResponseTimeTimeMedian
+HERALD_adapted,mixed,All scored resolvers,42,224,240,55,59,0,0,36,19,32,27,0.5142857142857142,0.4576271186440678,0.34545454545454546,0.6718686588302045,0.23503512470051646,LOF
+LogisticRegression,target_in_train,AdGuard,42,187,211,9,7,37,29,8,1,0,7,0.9333333333333333,1.0,0.1111111111111111,0.9821428571428572,0.003571458160877228,
+RandomForest,target_in_train,AdGuard,42,187,211,9,7,37,29,9,0,0,7,1.0,1.0,0.0,0.9999999999999999,0.05093125021085143,
+XGBoost,target_in_train,AdGuard,42,187,211,9,7,37,29,9,0,0,7,1.0,1.0,0.0,1.0,0.026697750203311443,
+PLOS_RFE_XGB,target_in_train,AdGuard,42,187,211,9,7,37,29,9,0,0,7,1.0,1.0,0.0,1.0,0.09504904225468636,Duration|FlowBytesSent|PacketLengthVariance|PacketLengthMean|PacketLengthMedian|PacketLengthMode|PacketLengthSkewFromMode|PacketLengthCoefficientofVariation|PacketTimeVariance|PacketTimeMean|PacketTimeSkewFromMedian|PacketTimeSkewFromMode|PacketTimeCoefficientofVariation
+HERALD_adapted,target_in_train,AdGuard,42,187,211,9,7,37,29,6,3,0,7,0.8235294117647058,1.0,0.3333333333333333,0.8619047619047618,0.1974264159798622,OCSVM|LOF
+LogisticRegression,target_held_out,AdGuard,42,187,211,9,7,0,0,7,2,0,7,0.875,1.0,0.2222222222222222,0.6893424036281179,0.0030670827254652977,
+RandomForest,target_held_out,AdGuard,42,187,211,9,7,0,0,8,1,0,7,0.9333333333333333,1.0,0.1111111111111111,0.8522108843537415,0.04942387482151389,
+XGBoost,target_held_out,AdGuard,42,187,211,9,7,0,0,8,1,0,7,0.9333333333333333,1.0,0.1111111111111111,0.9821428571428571,0.025319833774119616,
+PLOS_RFE_XGB,target_held_out,AdGuard,42,187,211,9,7,0,0,8,1,1,6,0.8571428571428571,0.8571428571428571,0.1111111111111111,0.982142857142857,0.09417124977335334,Duration|FlowSentRate|FlowBytesReceived|PacketLengthVariance|PacketLengthMean|PacketLengthMode|PacketLengthSkewFromMode|PacketLengthCoefficientofVariation|PacketTimeVariance|PacketTimeMean|PacketTimeMedian|ResponseTimeTimeMedian|ResponseTimeTimeCoefficientofVariation
+HERALD_adapted,target_held_out,AdGuard,42,187,211,9,7,0,0,6,3,2,5,0.6666666666666666,0.7142857142857143,0.3333333333333333,0.550253318110461,0.19938054215162992,LOF
+LogisticRegression,target_in_train,Cloudflare,42,199,209,6,8,25,31,5,1,3,5,0.7142857142857143,0.625,0.16666666666666666,0.8702380952380953,0.0035465420223772526,
+RandomForest,target_in_train,Cloudflare,42,199,209,6,8,25,31,6,0,1,7,0.9333333333333333,0.875,0.0,1.0,0.05147616658359766,
+XGBoost,target_in_train,Cloudflare,42,199,209,6,8,25,31,6,0,1,7,0.9333333333333333,0.875,0.0,0.975,0.027615667320787907,
+PLOS_RFE_XGB,target_in_train,Cloudflare,42,199,209,6,8,25,31,6,0,2,6,0.8571428571428571,0.75,0.0,0.9464285714285714,0.09835175005719066,Duration|FlowBytesSent|FlowBytesReceived|PacketLengthVariance|PacketLengthMean|PacketLengthMedian|PacketLengthMode|PacketLengthSkewFromMode|PacketLengthCoefficientofVariation|PacketTimeVariance|PacketTimeMean|PacketTimeMedian|PacketTimeSkewFromMedian
+HERALD_adapted,target_in_train,Cloudflare,42,199,209,6,8,25,31,1,5,3,5,0.5555555555555556,0.625,0.8333333333333334,0.6424148767898769,0.20247733313590288,LOF
+LogisticRegression,target_held_out,Cloudflare,42,199,209,6,8,0,0,5,1,4,4,0.6153846153846154,0.5,0.16666666666666666,0.8422619047619048,0.0034305001609027386,
+RandomForest,target_held_out,Cloudflare,42,199,209,6,8,0,0,6,0,7,1,0.2222222222222222,0.125,0.0,0.959375,0.047519167419523,
+XGBoost,target_held_out,Cloudflare,42,199,209,6,8,0,0,6,0,8,0,0.0,0.0,0.0,0.9241452991452992,0.018084540963172913,
+PLOS_RFE_XGB,target_held_out,Cloudflare,42,199,209,6,8,0,0,6,0,8,0,0.0,0.0,0.0,0.9427083333333334,0.0648424169048667,Duration|FlowSentRate|FlowBytesReceived|PacketLengthVariance|PacketLengthMean|PacketLengthMedian|PacketLengthMode|PacketLengthSkewFromMode|PacketTimeMedian|PacketTimeSkewFromMode|ResponseTimeTimeVariance|ResponseTimeTimeMedian|ResponseTimeTimeCoefficientofVariation
+HERALD_adapted,target_held_out,Cloudflare,42,199,209,6,8,0,0,6,0,4,4,0.6666666666666666,0.5,0.0,0.8510281385281385,0.19476970797404647,LOF
+LogisticRegression,target_in_train,Google DNS,42,87,198,34,10,21,42,26,8,0,10,0.7142857142857143,1.0,0.23529411764705882,0.8926587301587301,0.003064165823161602,
+RandomForest,target_in_train,Google DNS,42,87,198,34,10,21,42,32,2,0,10,0.9090909090909091,1.0,0.058823529411764705,1.0,0.046449458692222834,
+XGBoost,target_in_train,Google DNS,42,87,198,34,10,21,42,33,1,0,10,0.9523809523809523,1.0,0.029411764705882353,1.0,0.02289300039410591,
+PLOS_RFE_XGB,target_in_train,Google DNS,42,87,198,34,10,21,42,33,1,0,10,0.9523809523809523,1.0,0.029411764705882353,1.0,0.08196387533098459,Duration|FlowBytesSent|PacketLengthVariance|PacketLengthMean|PacketLengthMedian|PacketLengthMode|PacketLengthSkewFromMedian|PacketLengthSkewFromMode|PacketLengthCoefficientofVariation|PacketTimeSkewFromMode|ResponseTimeTimeVariance|ResponseTimeTimeSkewFromMode|ResponseTimeTimeCoefficientofVariation
+HERALD_adapted,target_in_train,Google DNS,42,87,198,34,10,21,42,33,1,3,7,0.7777777777777778,0.7,0.029411764705882353,0.6992243867243868,0.19017479056492448,OCSVM
+LogisticRegression,target_held_out,Google DNS,42,87,198,34,10,0,0,27,7,3,7,0.5833333333333334,0.7,0.20588235294117646,0.5840048840048839,0.0033542909659445286,
+RandomForest,target_held_out,Google DNS,42,87,198,34,10,0,0,34,0,0,10,1.0,1.0,0.0,1.0,0.045006709173321724,
+XGBoost,target_held_out,Google DNS,42,87,198,34,10,0,0,34,0,0,10,1.0,1.0,0.0,0.9999999999999999,0.022599167190492153,
+PLOS_RFE_XGB,target_held_out,Google DNS,42,87,198,34,10,0,0,34,0,0,10,1.0,1.0,0.0,0.9999999999999999,0.08266620803624392,Duration|FlowBytesSent|FlowReceivedRate|PacketLengthMean|PacketLengthMedian|PacketLengthMode|PacketLengthSkewFromMode|PacketLengthCoefficientofVariation|PacketTimeMean|PacketTimeMedian|PacketTimeSkewFromMode|ResponseTimeTimeVariance|ResponseTimeTimeMedian
+HERALD_adapted,target_held_out,Google DNS,42,87,198,34,10,0,0,33,1,7,3,0.42857142857142855,0.3,0.029411764705882353,0.5441181501425404,0.19231029180809855,OCSVM|LOF
+LogisticRegression,target_in_train,Quad9,42,199,102,6,34,25,25,4,2,10,24,0.8,0.7058823529411765,0.3333333333333333,0.8811187013168038,0.0029763751663267612,
+RandomForest,target_in_train,Quad9,42,199,102,6,34,25,25,6,0,0,34,1.0,1.0,0.0,1.0,0.046252166852355,
+XGBoost,target_in_train,Quad9,42,199,102,6,34,25,25,6,0,1,33,0.9850746268656716,0.9705882352941176,0.0,1.0,0.02434995910152793,
+PLOS_RFE_XGB,target_in_train,Quad9,42,199,102,6,34,25,25,6,0,1,33,0.9850746268656716,0.9705882352941176,0.0,1.0,0.09052270883694291,Duration|FlowBytesSent|FlowBytesReceived|FlowReceivedRate|PacketLengthVariance|PacketLengthMean|PacketLengthMedian|PacketLengthMode|PacketTimeVariance|PacketTimeMedian|PacketTimeSkewFromMedian|ResponseTimeTimeVariance|ResponseTimeTimeMean
+HERALD_adapted,target_in_train,Quad9,42,199,102,6,34,25,25,3,3,9,25,0.8064516129032258,0.7352941176470589,0.5,0.8842421114517798,0.19889958389103413,OCSVM|LOF
+LogisticRegression,target_held_out,Quad9,42,199,102,6,34,0,0,4,2,30,4,0.2,0.11764705882352941,0.3333333333333333,0.8685563270432514,0.00295512517914176,
+RandomForest,target_held_out,Quad9,42,199,102,6,34,0,0,5,1,29,5,0.25,0.14705882352941177,0.16666666666666666,0.9171809793467413,0.0445805829949677,
+XGBoost,target_held_out,Quad9,42,199,102,6,34,0,0,6,0,12,22,0.7857142857142857,0.6470588235294118,0.0,0.9896033276007324,0.02300812490284443,
+PLOS_RFE_XGB,target_held_out,Quad9,42,199,102,6,34,0,0,6,0,12,22,0.7857142857142857,0.6470588235294118,0.0,0.9922859715139128,0.08888129238039255,Duration|FlowBytesSent|FlowBytesReceived|FlowReceivedRate|PacketLengthMedian|PacketLengthMode|PacketLengthCoefficientofVariation|PacketTimeVariance|PacketTimeMean|PacketTimeMedian|PacketTimeSkewFromMedian|PacketTimeCoefficientofVariation|ResponseTimeTimeMedian
+HERALD_adapted,target_held_out,Quad9,42,199,102,6,34,0,0,5,1,25,9,0.4090909090909091,0.2647058823529412,0.16666666666666666,0.9113588521727467,0.1942845000885427,OCSVM|LOF
+LogisticRegression,mixed,All scored resolvers,73,224,240,55,59,0,0,43,12,4,55,0.873015873015873,0.9322033898305084,0.21818181818181817,0.9183854179730565,0.003691249992698431,
+RandomForest,mixed,All scored resolvers,73,224,240,55,59,0,0,55,0,1,58,0.9914529914529915,0.9830508474576272,0.0,0.9973365617433414,0.05411212518811226,
+XGBoost,mixed,All scored resolvers,73,224,240,55,59,0,0,55,0,2,57,0.9827586206896551,0.9661016949152542,0.0,0.9965643609711407,0.027423041872680187,
+PLOS_RFE_XGB,mixed,All scored resolvers,73,224,240,55,59,0,0,55,0,2,57,0.9827586206896551,0.9661016949152542,0.0,0.99603786044464,0.09814087534323335,Duration|FlowBytesSent|FlowBytesReceived|PacketLengthVariance|PacketLengthMean|PacketLengthMedian|PacketLengthMode|PacketLengthSkewFromMode|PacketLengthCoefficientofVariation|PacketTimeVariance|PacketTimeMean|PacketTimeSkewFromMode|ResponseTimeTimeMedian
+HERALD_adapted,mixed,All scored resolvers,73,224,240,55,59,0,0,50,5,40,19,0.4578313253012048,0.3220338983050847,0.09090909090909091,0.6889498584470888,0.2020450420677662,OCSVM|LOF
+LogisticRegression,target_in_train,AdGuard,73,187,211,9,7,37,29,8,1,0,7,0.9333333333333333,1.0,0.1111111111111111,0.9821428571428572,0.0033621247857809067,
+RandomForest,target_in_train,AdGuard,73,187,211,9,7,37,29,9,0,0,7,1.0,1.0,0.0,0.9999999999999998,0.04992637503892183,
+XGBoost,target_in_train,AdGuard,73,187,211,9,7,37,29,9,0,0,7,1.0,1.0,0.0,0.9999999999999998,0.0260216249153018,
+PLOS_RFE_XGB,target_in_train,AdGuard,73,187,211,9,7,37,29,9,0,0,7,1.0,1.0,0.0,1.0,0.09761166712269187,Duration|FlowBytesSent|FlowBytesReceived|FlowReceivedRate|PacketLengthVariance|PacketLengthMean|PacketLengthMedian|PacketLengthMode|PacketLengthSkewFromMode|PacketTimeMean|PacketTimeMedian|PacketTimeSkewFromMedian|PacketTimeSkewFromMode
+HERALD_adapted,target_in_train,AdGuard,73,187,211,9,7,37,29,5,4,0,7,0.7777777777777778,1.0,0.4444444444444444,0.9464285714285713,0.19604150019586086,OCSVM|LOF
+LogisticRegression,target_held_out,AdGuard,73,187,211,9,7,0,0,7,2,0,7,0.875,1.0,0.2222222222222222,0.6893424036281179,0.0030316668562591076,
+RandomForest,target_held_out,AdGuard,73,187,211,9,7,0,0,8,1,0,7,0.9333333333333333,1.0,0.1111111111111111,0.982142857142857,0.049793458078056574,
+XGBoost,target_held_out,AdGuard,73,187,211,9,7,0,0,8,1,0,7,0.9333333333333333,1.0,0.1111111111111111,0.9821428571428571,0.025298667140305042,
+PLOS_RFE_XGB,target_held_out,AdGuard,73,187,211,9,7,0,0,8,1,1,6,0.8571428571428571,0.8571428571428571,0.1111111111111111,0.982142857142857,0.0934125417843461,Duration|FlowSentRate|FlowBytesReceived|PacketLengthVariance|PacketLengthMean|PacketLengthMode|PacketLengthSkewFromMode|PacketLengthCoefficientofVariation|PacketTimeVariance|PacketTimeMean|PacketTimeMedian|ResponseTimeTimeMedian|ResponseTimeTimeCoefficientofVariation
+HERALD_adapted,target_held_out,AdGuard,73,187,211,9,7,0,0,6,3,4,3,0.46153846153846156,0.42857142857142855,0.3333333333333333,0.6452380952380952,0.19871833268553019,LOF
+LogisticRegression,target_in_train,Cloudflare,73,199,209,6,8,25,31,5,1,3,5,0.7142857142857143,0.625,0.16666666666666666,0.856845238095238,0.0035246252082288265,
+RandomForest,target_in_train,Cloudflare,73,199,209,6,8,25,31,6,0,1,7,0.9333333333333333,0.875,0.0,1.0,0.05011958396062255,
+XGBoost,target_in_train,Cloudflare,73,199,209,6,8,25,31,6,0,1,7,0.9333333333333333,0.875,0.0,0.9519230769230769,0.026889708824455738,
+PLOS_RFE_XGB,target_in_train,Cloudflare,73,199,209,6,8,25,31,6,0,1,7,0.9333333333333333,0.875,0.0,0.9519230769230769,0.09862462477758527,Duration|FlowBytesSent|FlowBytesReceived|PacketLengthVariance|PacketLengthMean|PacketLengthMedian|PacketLengthMode|PacketLengthSkewFromMedian|PacketLengthSkewFromMode|PacketTimeVariance|PacketTimeMean|ResponseTimeTimeVariance|ResponseTimeTimeMedian
+HERALD_adapted,target_in_train,Cloudflare,73,199,209,6,8,25,31,2,4,2,6,0.6666666666666666,0.75,0.6666666666666666,0.5205176767676767,0.20046425005421042,OCSVM|LOF
+LogisticRegression,target_held_out,Cloudflare,73,199,209,6,8,0,0,5,1,4,4,0.6153846153846154,0.5,0.16666666666666666,0.8422619047619048,0.0034067081287503242,
+RandomForest,target_held_out,Cloudflare,73,199,209,6,8,0,0,6,0,7,1,0.2222222222222222,0.125,0.0,0.9502840909090909,0.04836691729724407,
+XGBoost,target_held_out,Cloudflare,73,199,209,6,8,0,0,6,0,8,0,0.0,0.0,0.0,0.9241452991452992,0.018076542299240828,
+PLOS_RFE_XGB,target_held_out,Cloudflare,73,199,209,6,8,0,0,6,0,8,0,0.0,0.0,0.0,0.9427083333333334,0.06513341702520847,Duration|FlowSentRate|FlowBytesReceived|PacketLengthVariance|PacketLengthMean|PacketLengthMedian|PacketLengthMode|PacketLengthSkewFromMode|PacketTimeMedian|PacketTimeSkewFromMode|ResponseTimeTimeVariance|ResponseTimeTimeMedian|ResponseTimeTimeCoefficientofVariation
+HERALD_adapted,target_held_out,Cloudflare,73,199,209,6,8,0,0,5,1,6,2,0.36363636363636365,0.25,0.16666666666666666,0.7343073593073592,0.19970033317804337,LOF
+LogisticRegression,target_in_train,Google DNS,73,87,198,34,10,21,42,26,8,0,10,0.7142857142857143,1.0,0.23529411764705882,0.9013235294117646,0.003391458187252283,
+RandomForest,target_in_train,Google DNS,73,87,198,34,10,21,42,30,4,0,10,0.8333333333333334,1.0,0.11764705882352941,0.9999999999999999,0.04571399977430701,
+XGBoost,target_in_train,Google DNS,73,87,198,34,10,21,42,34,0,0,10,1.0,1.0,0.0,1.0,0.02160945814102888,
+PLOS_RFE_XGB,target_in_train,Google DNS,73,87,198,34,10,21,42,34,0,0,10,1.0,1.0,0.0,1.0,0.07911249995231628,Duration|FlowBytesSent|FlowSentRate|FlowBytesReceived|PacketLengthMean|PacketLengthMedian|PacketLengthMode|PacketLengthSkewFromMedian|PacketTimeMean|PacketTimeMedian|ResponseTimeTimeVariance|ResponseTimeTimeMode|ResponseTimeTimeCoefficientofVariation
+HERALD_adapted,target_in_train,Google DNS,73,87,198,34,10,21,42,28,6,3,7,0.6086956521739131,0.7,0.17647058823529413,0.7625133689839572,0.19214637484401464,OCSVM
+LogisticRegression,target_held_out,Google DNS,73,87,198,34,10,0,0,27,7,3,7,0.5833333333333334,0.7,0.20588235294117646,0.5840048840048839,0.003305249847471714,
+RandomForest,target_held_out,Google DNS,73,87,198,34,10,0,0,34,0,0,10,1.0,1.0,0.0,1.0,0.05103195831179619,
+XGBoost,target_held_out,Google DNS,73,87,198,34,10,0,0,34,0,0,10,1.0,1.0,0.0,0.9999999999999999,0.02255370793864131,
+PLOS_RFE_XGB,target_held_out,Google DNS,73,87,198,34,10,0,0,34,0,0,10,1.0,1.0,0.0,0.9999999999999999,0.08238962478935719,Duration|FlowBytesSent|FlowReceivedRate|PacketLengthMean|PacketLengthMedian|PacketLengthMode|PacketLengthSkewFromMode|PacketLengthCoefficientofVariation|PacketTimeMean|PacketTimeMedian|PacketTimeSkewFromMode|ResponseTimeTimeVariance|ResponseTimeTimeMedian
+HERALD_adapted,target_held_out,Google DNS,73,87,198,34,10,0,0,28,6,5,5,0.47619047619047616,0.5,0.17647058823529413,0.3205501987137096,0.19623212469741702,OCSVM|LOF
+LogisticRegression,target_in_train,Quad9,73,199,102,6,34,25,25,2,4,11,23,0.7540983606557377,0.6764705882352942,0.6666666666666666,0.882119052923166,0.0033984999172389507,
+RandomForest,target_in_train,Quad9,73,199,102,6,34,25,25,6,0,4,30,0.9375,0.8823529411764706,0.0,0.9982946119624321,0.04606754193082452,
+XGBoost,target_in_train,Quad9,73,199,102,6,34,25,25,6,0,1,33,0.9850746268656716,0.9705882352941176,0.0,0.9991596638655463,0.023554082959890366,
+PLOS_RFE_XGB,target_in_train,Quad9,73,199,102,6,34,25,25,6,0,1,33,0.9850746268656716,0.9705882352941176,0.0,0.9976152623211447,0.0840159161016345,Duration|FlowBytesReceived|FlowReceivedRate|PacketLengthVariance|PacketLengthMean|PacketLengthMedian|PacketLengthMode|PacketLengthSkewFromMode|PacketTimeVariance|PacketTimeMean|PacketTimeMedian|PacketTimeCoefficientofVariation|ResponseTimeTimeMedian
+HERALD_adapted,target_in_train,Quad9,73,199,102,6,34,25,25,6,0,27,7,0.34146341463414637,0.20588235294117646,0.0,0.8828418561345168,0.19250379130244255,OCSVM|LOF
+LogisticRegression,target_held_out,Quad9,73,199,102,6,34,0,0,4,2,30,4,0.2,0.11764705882352941,0.3333333333333333,0.8685563270432514,0.0029676659032702446,
+RandomForest,target_held_out,Quad9,73,199,102,6,34,0,0,5,1,29,5,0.25,0.14705882352941177,0.16666666666666666,0.9397588221974305,0.04495170805603266,
+XGBoost,target_held_out,Quad9,73,199,102,6,34,0,0,6,0,12,22,0.7857142857142857,0.6470588235294118,0.0,0.9896033276007324,0.023073500022292137,
+PLOS_RFE_XGB,target_held_out,Quad9,73,199,102,6,34,0,0,6,0,12,22,0.7857142857142857,0.6470588235294118,0.0,0.9922859715139128,0.09976858319714665,Duration|FlowBytesSent|FlowBytesReceived|FlowReceivedRate|PacketLengthMedian|PacketLengthMode|PacketLengthCoefficientofVariation|PacketTimeVariance|PacketTimeMean|PacketTimeMedian|PacketTimeSkewFromMedian|PacketTimeCoefficientofVariation|ResponseTimeTimeMedian
+HERALD_adapted,target_held_out,Quad9,73,199,102,6,34,0,0,3,3,27,7,0.3181818181818182,0.20588235294117646,0.5,0.8322748237313347,0.193017624784261,OCSVM|LOF
+LogisticRegression,mixed,All scored resolvers,101,224,240,55,59,0,0,43,12,4,55,0.873015873015873,0.9322033898305084,0.21818181818181817,0.9183854179730565,0.0037067499943077564,
+RandomForest,mixed,All scored resolvers,101,224,240,55,59,0,0,55,0,1,58,0.9914529914529915,0.9830508474576272,0.0,0.9975436010808156,0.05460825003683567,
+XGBoost,mixed,All scored resolvers,101,224,240,55,59,0,0,55,0,2,57,0.9827586206896551,0.9661016949152542,0.0,0.9965643609711407,0.027580667287111282,
+PLOS_RFE_XGB,mixed,All scored resolvers,101,224,240,55,59,0,0,55,0,2,57,0.9827586206896551,0.9661016949152542,0.0,0.99603786044464,0.0994023340754211,Duration|FlowBytesSent|FlowBytesReceived|PacketLengthVariance|PacketLengthMean|PacketLengthMedian|PacketLengthMode|PacketLengthSkewFromMode|PacketLengthCoefficientofVariation|PacketTimeVariance|PacketTimeMean|PacketTimeSkewFromMode|ResponseTimeTimeMedian
+HERALD_adapted,mixed,All scored resolvers,101,224,240,55,59,0,0,36,19,27,32,0.5818181818181818,0.5423728813559322,0.34545454545454546,0.56108837573876,0.20172170782461762,LOF
+LogisticRegression,target_in_train,AdGuard,101,187,211,9,7,37,29,8,1,0,7,0.9333333333333333,1.0,0.1111111111111111,0.9821428571428572,0.0035181669518351555,
+RandomForest,target_in_train,AdGuard,101,187,211,9,7,37,29,9,0,0,7,1.0,1.0,0.0,0.9999999999999999,0.04992391588166356,
+XGBoost,target_in_train,AdGuard,101,187,211,9,7,37,29,9,0,0,7,1.0,1.0,0.0,1.0,0.02636520890519023,
+PLOS_RFE_XGB,target_in_train,AdGuard,101,187,211,9,7,37,29,9,0,0,7,1.0,1.0,0.0,1.0,0.09426791686564684,Duration|FlowBytesSent|FlowBytesReceived|FlowReceivedRate|PacketLengthVariance|PacketLengthMedian|PacketLengthMode|PacketLengthSkewFromMedian|PacketLengthSkewFromMode|PacketLengthCoefficientofVariation|PacketTimeMean|PacketTimeMedian|ResponseTimeTimeVariance
+HERALD_adapted,target_in_train,AdGuard,101,187,211,9,7,37,29,6,3,1,6,0.75,0.8571428571428571,0.3333333333333333,0.6654761904761906,0.19560041604563594,LOF
+LogisticRegression,target_held_out,AdGuard,101,187,211,9,7,0,0,7,2,0,7,0.875,1.0,0.2222222222222222,0.6893424036281179,0.00303058372810483,
+RandomForest,target_held_out,AdGuard,101,187,211,9,7,0,0,8,1,0,7,0.9333333333333333,1.0,0.1111111111111111,0.9141156462585034,0.04986704187467694,
+XGBoost,target_held_out,AdGuard,101,187,211,9,7,0,0,8,1,0,7,0.9333333333333333,1.0,0.1111111111111111,0.9821428571428571,0.026057290844619274,
+PLOS_RFE_XGB,target_held_out,AdGuard,101,187,211,9,7,0,0,8,1,1,6,0.8571428571428571,0.8571428571428571,0.1111111111111111,0.982142857142857,0.09402325004339218,Duration|FlowSentRate|FlowBytesReceived|PacketLengthVariance|PacketLengthMean|PacketLengthMode|PacketLengthSkewFromMode|PacketLengthCoefficientofVariation|PacketTimeVariance|PacketTimeMean|PacketTimeMedian|ResponseTimeTimeMedian|ResponseTimeTimeCoefficientofVariation
+HERALD_adapted,target_held_out,AdGuard,101,187,211,9,7,0,0,3,6,1,6,0.631578947368421,0.8571428571428571,0.6666666666666666,0.722161172161172,0.19800037471577525,OCSVM|LOF
+LogisticRegression,target_in_train,Cloudflare,101,199,209,6,8,25,31,5,1,3,5,0.7142857142857143,0.625,0.16666666666666666,0.856845238095238,0.003360041882842779,
+RandomForest,target_in_train,Cloudflare,101,199,209,6,8,25,31,6,0,1,7,0.9333333333333333,0.875,0.0,0.9861111111111112,0.0507298749871552,
+XGBoost,target_in_train,Cloudflare,101,199,209,6,8,25,31,6,0,1,7,0.9333333333333333,0.875,0.0,0.975,0.027520874980837107,
+PLOS_RFE_XGB,target_in_train,Cloudflare,101,199,209,6,8,25,31,6,0,2,6,0.8571428571428571,0.75,0.0,0.9583333333333333,0.09740058286115527,Duration|FlowBytesSent|FlowBytesReceived|PacketLengthVariance|PacketLengthMean|PacketLengthMedian|PacketLengthMode|PacketLengthSkewFromMode|PacketLengthCoefficientofVariation|PacketTimeVariance|PacketTimeMean|PacketTimeMedian|PacketTimeSkewFromMode
+HERALD_adapted,target_in_train,Cloudflare,101,199,209,6,8,25,31,0,6,1,7,0.6666666666666666,0.875,1.0,0.5648726273726274,0.19742470793426037,OCSVM|LOF
+LogisticRegression,target_held_out,Cloudflare,101,199,209,6,8,0,0,5,1,4,4,0.6153846153846154,0.5,0.16666666666666666,0.8422619047619048,0.003523792140185833,
+RandomForest,target_held_out,Cloudflare,101,199,209,6,8,0,0,6,0,7,1,0.2222222222222222,0.125,0.0,0.975,0.04821379063650966,
+XGBoost,target_held_out,Cloudflare,101,199,209,6,8,0,0,6,0,8,0,0.0,0.0,0.0,0.9241452991452992,0.017767792101949453,
+PLOS_RFE_XGB,target_held_out,Cloudflare,101,199,209,6,8,0,0,6,0,8,0,0.0,0.0,0.0,0.9427083333333334,0.06607070798054338,Duration|FlowSentRate|FlowBytesReceived|PacketLengthVariance|PacketLengthMean|PacketLengthMedian|PacketLengthMode|PacketLengthSkewFromMode|PacketTimeMedian|PacketTimeSkewFromMode|ResponseTimeTimeVariance|ResponseTimeTimeMedian|ResponseTimeTimeCoefficientofVariation
+HERALD_adapted,target_held_out,Cloudflare,101,199,209,6,8,0,0,5,1,4,4,0.6153846153846154,0.5,0.16666666666666666,0.843452380952381,0.19689858285710216,LOF
+LogisticRegression,target_in_train,Google DNS,101,87,198,34,10,21,42,26,8,0,10,0.7142857142857143,1.0,0.23529411764705882,0.8646672771672771,0.003206667024642229,
+RandomForest,target_in_train,Google DNS,101,87,198,34,10,21,42,33,1,0,10,0.9523809523809523,1.0,0.029411764705882353,1.0,0.04591599991545081,
+XGBoost,target_in_train,Google DNS,101,87,198,34,10,21,42,34,0,0,10,1.0,1.0,0.0,1.0,0.02214479213580489,
+PLOS_RFE_XGB,target_in_train,Google DNS,101,87,198,34,10,21,42,33,1,0,10,0.9523809523809523,1.0,0.029411764705882353,1.0,0.07719079172238708,Duration|PacketLengthVariance|PacketLengthMedian|PacketLengthMode|PacketLengthSkewFromMedian|PacketLengthSkewFromMode|PacketLengthCoefficientofVariation|PacketTimeMean|PacketTimeMedian|PacketTimeCoefficientofVariation|ResponseTimeTimeMode|ResponseTimeTimeSkewFromMode|ResponseTimeTimeCoefficientofVariation
+HERALD_adapted,target_in_train,Google DNS,101,87,198,34,10,21,42,34,0,4,6,0.75,0.6,0.0,0.7686072708653353,0.19203691696748137,OCSVM|LOF
+LogisticRegression,target_held_out,Google DNS,101,87,198,34,10,0,0,27,7,3,7,0.5833333333333334,0.7,0.20588235294117646,0.5840048840048839,0.003152499906718731,
+RandomForest,target_held_out,Google DNS,101,87,198,34,10,0,0,34,0,0,10,1.0,1.0,0.0,1.0,0.045001083984971046,
+XGBoost,target_held_out,Google DNS,101,87,198,34,10,0,0,34,0,0,10,1.0,1.0,0.0,0.9999999999999999,0.02280691685155034,
+PLOS_RFE_XGB,target_held_out,Google DNS,101,87,198,34,10,0,0,34,0,0,10,1.0,1.0,0.0,0.9999999999999999,0.08332554111257195,Duration|FlowBytesSent|FlowReceivedRate|PacketLengthMean|PacketLengthMedian|PacketLengthMode|PacketLengthSkewFromMode|PacketLengthCoefficientofVariation|PacketTimeMean|PacketTimeMedian|PacketTimeSkewFromMode|ResponseTimeTimeVariance|ResponseTimeTimeMedian
+HERALD_adapted,target_held_out,Google DNS,101,87,198,34,10,0,0,29,5,6,4,0.42105263157894735,0.4,0.14705882352941177,0.4912850140056022,0.19274195889011025,OCSVM|LOF
+LogisticRegression,target_in_train,Quad9,101,199,102,6,34,25,25,3,3,12,22,0.7457627118644068,0.6470588235294118,0.5,0.9108371727552501,0.0032615833915770054,
+RandomForest,target_in_train,Quad9,101,199,102,6,34,25,25,6,0,3,31,0.9538461538461539,0.9117647058823529,0.0,1.0,0.045997916255146265,
+XGBoost,target_in_train,Quad9,101,199,102,6,34,25,25,6,0,2,32,0.9696969696969697,0.9411764705882353,0.0,1.0,0.022789709270000458,
+PLOS_RFE_XGB,target_in_train,Quad9,101,199,102,6,34,25,25,6,0,1,33,0.9850746268656716,0.9705882352941176,0.0,1.0,0.08238670788705349,Duration|FlowBytesSent|FlowBytesReceived|PacketLengthMean|PacketLengthMedian|PacketLengthMode|PacketLengthSkewFromMode|PacketLengthCoefficientofVariation|PacketTimeVariance|PacketTimeMean|PacketTimeSkewFromMedian|PacketTimeSkewFromMode|ResponseTimeTimeMedian
+HERALD_adapted,target_in_train,Quad9,101,199,102,6,34,25,25,4,2,25,9,0.4,0.2647058823529412,0.3333333333333333,0.8723502943362714,0.19674658263102174,OCSVM|LOF
+LogisticRegression,target_held_out,Quad9,101,199,102,6,34,0,0,4,2,30,4,0.2,0.11764705882352941,0.3333333333333333,0.8685563270432514,0.0029635843820869923,
+RandomForest,target_held_out,Quad9,101,199,102,6,34,0,0,5,1,30,4,0.20512820512820512,0.11764705882352941,0.16666666666666666,0.9046680055755795,0.04464387474581599,
+XGBoost,target_held_out,Quad9,101,199,102,6,34,0,0,6,0,12,22,0.7857142857142857,0.6470588235294118,0.0,0.9896033276007324,0.023032417055219412,
+PLOS_RFE_XGB,target_held_out,Quad9,101,199,102,6,34,0,0,6,0,12,22,0.7857142857142857,0.6470588235294118,0.0,0.9922859715139128,0.0841812496073544,Duration|FlowBytesSent|FlowBytesReceived|FlowReceivedRate|PacketLengthMedian|PacketLengthMode|PacketLengthCoefficientofVariation|PacketTimeVariance|PacketTimeMean|PacketTimeMedian|PacketTimeSkewFromMedian|PacketTimeCoefficientofVariation|ResponseTimeTimeMedian
+HERALD_adapted,target_held_out,Quad9,101,199,102,6,34,0,0,3,3,23,11,0.4583333333333333,0.3235294117647059,0.5,0.8861330045403786,0.1958642080426216,OCSVM|LOF

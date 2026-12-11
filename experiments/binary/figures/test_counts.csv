@@ -1,0 +1,13 @@
+target,fold,test_benign,test_tunnel
+AdGuard,1,1706,1876
+AdGuard,2,684,2188
+AdGuard,3,327,4931
+Cloudflare,1,835,2242
+Cloudflare,2,338,5102
+Cloudflare,3,330,5498
+Google DNS,1,1297,3712
+Google DNS,2,1736,4272
+Google DNS,3,537,14106
+Quad9,1,734,2700
+Quad9,2,1719,3345
+Quad9,3,417,111332

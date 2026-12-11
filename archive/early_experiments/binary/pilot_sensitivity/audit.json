@@ -1,0 +1,21 @@
+{
+  "input_rows": 580,
+  "audited_rows": 578,
+  "rows_with_parsed_capture_date": 578,
+  "normal_capture_days": 13,
+  "tunnel_capture_days": 15,
+  "overlapping_capture_days": 0,
+  "mixed_test_capture_days": 24,
+  "mixed_test_capture_days_also_in_development": 24,
+  "omitted_resolvers": {},
+  "seeds": [
+    42,
+    73,
+    101
+  ],
+  "train_sizes_per_class": [
+    20,
+    40,
+    80
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "model": "RF",
+  "protocol": "random_session",
+  "seed": 42,
+  "length": 16,
+  "train_seconds": 0.04166795901255682,
+  "train_counts": [
+    672,
+    81,
+    46
+  ],
+  "validation_counts": [
+    224,
+    27,
+    16
+  ],
+  "test_counts": [
+    224,
+    27,
+    16
+  ],
+  "test": {
+    "accuracy": 0.9962546816479401,
+    "macro_f1": 0.9885049213305553,
+    "weighted_f1": 0.9961984440205546,
+    "per_class_recall": [
+      1.0,
+      1.0,
+      0.9375
+    ],
+    "confusion_matrix": [
+      [
+        224,
+        0,
+        0
+      ],
+      [
+        0,
+        27,
+        0
+      ],
+      [
+        1,
+        0,
+        15
+      ]
+    ]
+  },
+  "validation": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "weighted_f1": 1.0,
+    "per_class_recall": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "confusion_matrix": [
+      [
+        224,
+        0,
+        0
+      ],
+      [
+        0,
+        27,
+        0
+      ],
+      [
+        0,
+        0,
+        16
+      ]
+    ]
+  },
+  "training": {}
+}

@@ -1,0 +1,77 @@
+{
+  "data": {
+    "input_rows": 269643,
+    "excluded_labels": 0,
+    "resolver_at_source_only": 49486,
+    "resolver_at_destination_only": 220157,
+    "no_resolver_match": 0,
+    "both_endpoints_match": 0,
+    "excluded_conflicting_rows": 341,
+    "collapsed_duplicate_rows": 478,
+    "rows_after_audit": 268824,
+    "by_resolver": {
+      "AdGuard": {
+        "benign": 2717,
+        "tunnel": 22173
+      },
+      "Cloudflare": {
+        "benign": 1666,
+        "tunnel": 29301
+      },
+      "Google DNS": {
+        "benign": 11748,
+        "tunnel": 41549
+      },
+      "Quad9": {
+        "benign": 2984,
+        "tunnel": 156686
+      }
+    }
+  },
+  "python": "3.12.13",
+  "torch": "2.15.0",
+  "sklearn": "1.9.1",
+  "xgboost": "3.4.1",
+  "numpy": "2.5.4",
+  "pandas": "2.3.3",
+  "platform": "macOS-15.6-arm64-arm-64bit",
+  "torch_threads": 2,
+  "features": [
+    "Duration",
+    "FlowBytesSent",
+    "FlowSentRate",
+    "FlowBytesReceived",
+    "FlowReceivedRate",
+    "PacketLengthVariance",
+    "PacketLengthStandardDeviation",
+    "PacketLengthMean",
+    "PacketLengthMedian",
+    "PacketLengthMode",
+    "PacketLengthSkewFromMedian",
+    "PacketLengthSkewFromMode",
+    "PacketLengthCoefficientofVariation",
+    "PacketTimeVariance",
+    "PacketTimeStandardDeviation",
+    "PacketTimeMean",
+    "PacketTimeMedian",
+    "PacketTimeMode",
+    "PacketTimeSkewFromMedian",
+    "PacketTimeSkewFromMode",
+    "PacketTimeCoefficientofVariation",
+    "ResponseTimeTimeVariance",
+    "ResponseTimeTimeStandardDeviation",
+    "ResponseTimeTimeMean",
+    "ResponseTimeTimeMedian",
+    "ResponseTimeTimeMode",
+    "ResponseTimeTimeSkewFromMedian",
+    "ResponseTimeTimeSkewFromMode",
+    "ResponseTimeTimeCoefficientofVariation"
+  ],
+  "files": {
+    "cira_layer2.csv.gz": "e329e0b7314aa33965effb72ebeee2f4c0f6b341a79333a2bf0385d7c1891f30",
+    "paper_models.py": "4af27bfa693f6789bd33cb3ad48b262b6ca280f7dcaa9d2491b7457fb41fb39f",
+    "run_study.py": "c7b89938f5881ecc99a48a11e73e0530857d138f9e667f5dac3061eaf5f1f576",
+    "compare_capture_days.py": "1e7bad8acf0dd905953f7f751415b647722471b62d695b632fdb720f3a38263e",
+    "compare_detectors.py": "a8e09ef06168771da8166b2682a9b511617c5eacc425ab06da7e68a306c76ba1"
+  }
+}

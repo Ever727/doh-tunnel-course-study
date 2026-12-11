@@ -1,0 +1,16 @@
+{
+  "configurations": 56,
+  "main": 42,
+  "ablations": 12,
+  "length_variants": 2,
+  "code_and_data_hashes": true,
+  "metrics_recomputed": true,
+  "split_disjointness": true,
+  "no_shared_input_fingerprints": true,
+  "temporal_order_by_tool": true,
+  "neural_checkpoint_predictions": 44,
+  "memory_replay_and_predict_before_update": true,
+  "support_excluded_from_all_adaptation_scores": true,
+  "TGM_strict_original_dataset_replication": false,
+  "AdaDoHTool_full_replication": false
+}

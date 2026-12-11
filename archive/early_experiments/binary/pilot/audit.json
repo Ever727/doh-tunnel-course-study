@@ -1,0 +1,81 @@
+{
+  "input_rows": 580,
+  "excluded_labels": 0,
+  "resolver_at_source_only": 105,
+  "resolver_at_destination_only": 475,
+  "no_resolver_match": 0,
+  "both_endpoints_match": 0,
+  "excluded_conflicting_rows": 0,
+  "collapsed_duplicate_rows": 2,
+  "rows_after_audit": 578,
+  "by_resolver": {
+    "AdGuard": {
+      "benign": 46,
+      "tunnel": 36
+    },
+    "Cloudflare": {
+      "benign": 31,
+      "tunnel": 39
+    },
+    "Google DNS": {
+      "benign": 171,
+      "tunnel": 52
+    },
+    "Quad9": {
+      "benign": 31,
+      "tunnel": 172
+    }
+  },
+  "unscored_resolvers": {},
+  "input_files": [
+    {
+      "name": "pilot_580_flows.csv",
+      "sha256": "041940e828efe285b3703b38e2ecbd58e2fb11fd95849395843c24940b0fd8c1"
+    }
+  ],
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "sklearn": "1.9.1",
+    "xgboost": "3.4.1"
+  },
+  "seeds": [
+    42,
+    73,
+    101
+  ],
+  "features": [
+    "Duration",
+    "FlowBytesSent",
+    "FlowSentRate",
+    "FlowBytesReceived",
+    "FlowReceivedRate",
+    "PacketLengthVariance",
+    "PacketLengthStandardDeviation",
+    "PacketLengthMean",
+    "PacketLengthMedian",
+    "PacketLengthMode",
+    "PacketLengthSkewFromMedian",
+    "PacketLengthSkewFromMode",
+    "PacketLengthCoefficientofVariation",
+    "PacketTimeVariance",
+    "PacketTimeStandardDeviation",
+    "PacketTimeMean",
+    "PacketTimeMedian",
+    "PacketTimeMode",
+    "PacketTimeSkewFromMedian",
+    "PacketTimeSkewFromMode",
+    "PacketTimeCoefficientofVariation",
+    "ResponseTimeTimeVariance",
+    "ResponseTimeTimeStandardDeviation",
+    "ResponseTimeTimeMean",
+    "ResponseTimeTimeMedian",
+    "ResponseTimeTimeMode",
+    "ResponseTimeTimeSkewFromMedian",
+    "ResponseTimeTimeSkewFromMode",
+    "ResponseTimeTimeCoefficientofVariation"
+  ],
+  "test_split_seed": 73,
+  "min_test_per_class": 6,
+  "train_per_class_cap": 2500
+}

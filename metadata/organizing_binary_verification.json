@@ -1,0 +1,43 @@
+{
+  "verified_configurations": 276,
+  "external_metric_rows": 120,
+  "all_experiments_complete": true,
+  "data_fingerprints_match": true,
+  "code_fingerprints_match": true,
+  "saved_predictions_match_labels": true,
+  "indices_and_capture_days_disjoint": true,
+  "target_test_and_source_validation_resolvers_verified": true,
+  "common_test_validation_and_training_sets_verified": true,
+  "unique_test_flow_count": 171964,
+  "thresholds_reselected_from_validation_only": true,
+  "confusion_matrices_f1_and_external_rates_recomputed": true,
+  "source_data_audit": {
+    "input_rows": 269643,
+    "excluded_labels": 0,
+    "resolver_at_source_only": 49486,
+    "resolver_at_destination_only": 220157,
+    "no_resolver_match": 0,
+    "both_endpoints_match": 0,
+    "excluded_conflicting_rows": 341,
+    "collapsed_duplicate_rows": 478,
+    "rows_after_audit": 268824,
+    "by_resolver": {
+      "AdGuard": {
+        "benign": 2717,
+        "tunnel": 22173
+      },
+      "Cloudflare": {
+        "benign": 1666,
+        "tunnel": 29301
+      },
+      "Google DNS": {
+        "benign": 11748,
+        "tunnel": 41549
+      },
+      "Quad9": {
+        "benign": 2984,
+        "tunnel": 156686
+      }
+    }
+  }
+}

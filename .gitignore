@@ -1,0 +1,23 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.env
+.env.*
+local_checks/
+**/plot_cache/
+**/study_rerun/
+**/figures_rerun/
+**/reproduced/
+**/verification_run/
+**/raw_pcaps/
+**/extracted_check/
+*.partial
+
+# Large source captures and offline ZIPs are stored in GitHub Releases.
+*.pcap
+*.pcapng
+*.tar.gz
+*.zip

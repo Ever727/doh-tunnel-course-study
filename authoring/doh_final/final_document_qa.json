@@ -1,0 +1,22 @@
+{
+  "report": "/Users/ever727/.codex/.chatgpt-projects/g-p-6ac84c9f1aa481918664d6214be620b1/outputs/doh_final/DoH隧道检测课程研究报告.docx",
+  "sha256": "63867c492015963511da3e865b051b2071097b54141327e75fbc4c5627aadd00",
+  "rendered_pages": 11,
+  "visually_reviewed_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "pages_1_to_4_identical_to_previous_review": true,
+  "layout_review": "passed",
+  "qa_directory": "/Users/ever727/.codex/.chatgpt-projects/g-p-6ac84c9f1aa481918664d6214be620b1/.build/doh_final/final_qa_v3",
+  "qa_pdf_for_delivery": false
+}

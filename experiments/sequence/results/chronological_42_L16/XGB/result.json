@@ -1,0 +1,77 @@
+{
+  "model": "XGB",
+  "protocol": "chronological",
+  "seed": 42,
+  "length": 16,
+  "train_seconds": 0.01688595802988857,
+  "train_counts": [
+    671,
+    80,
+    45
+  ],
+  "validation_counts": [
+    220,
+    25,
+    14
+  ],
+  "test_counts": [
+    223,
+    26,
+    15
+  ],
+  "test": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "weighted_f1": 1.0,
+    "per_class_recall": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "confusion_matrix": [
+      [
+        223,
+        0,
+        0
+      ],
+      [
+        0,
+        26,
+        0
+      ],
+      [
+        0,
+        0,
+        15
+      ]
+    ]
+  },
+  "validation": {
+    "accuracy": 0.9961389961389961,
+    "macro_f1": 0.9868984630889392,
+    "weighted_f1": 0.996071873622894,
+    "per_class_recall": [
+      1.0,
+      1.0,
+      0.9285714285714286
+    ],
+    "confusion_matrix": [
+      [
+        220,
+        0,
+        0
+      ],
+      [
+        0,
+        25,
+        0
+      ],
+      [
+        1,
+        0,
+        13
+      ]
+    ]
+  },
+  "training": {}
+}

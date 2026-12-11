@@ -1,0 +1,20 @@
+[
+  {
+    "name": "DoH课程研究_更新实验包.zip",
+    "bytes": 132744248,
+    "sha256": "0cf1e3ba642ca078d3fe816ce938e911ddf6578b4622a927b09203b30b7bd093",
+    "description": "2026-12-01 已核验的原离线交付包"
+  },
+  {
+    "name": "hkd_complete.zip",
+    "bytes": 509239055,
+    "sha256": "644219b24ffeca5408addec59b00bac2b3289f0fcaf1170224a2a06c51c50df8",
+    "description": "HKD 作者完整原始抓包 ZIP，含原始目录及逐小时副本"
+  },
+  {
+    "name": "external-source-materials.zip",
+    "bytes": 283588212,
+    "sha256": "0ecc0e18091e76e4abc65bcd270b4967893edc8b37b68b859de1a0b20cbb1b0f",
+    "description": "DNS.SB 抓包压缩前缀、HKD 预处理原表与提取源码"
+  }
+]

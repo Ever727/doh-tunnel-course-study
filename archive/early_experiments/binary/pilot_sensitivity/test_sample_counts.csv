@@ -1,0 +1,5 @@
+resolver,test_normal,test_tunnel,zero_false_alarms_upper_95pct
+AdGuard,9,7,0.2831288355631135
+Cloudflare,6,8,0.39303776899708276
+Google DNS,34,10,0.08433964335062538
+Quad9,6,34,0.39303776899708276

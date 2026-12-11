@@ -1,0 +1,84 @@
+{
+  "experiment": "withhold-iodine",
+  "target": "Quad9",
+  "fold": 1,
+  "setting": "seen",
+  "seed": 73,
+  "train_per_class": 2500,
+  "model": "XGBoost",
+  "train_rows": 5000,
+  "validation_rows": 3393,
+  "test_rows": 3434,
+  "test_benign": 734,
+  "test_tunnel": 2700,
+  "threshold": 0.9955559372901917,
+  "train_days": [
+    "2019-12-09",
+    "2019-12-11",
+    "2019-12-13",
+    "2019-12-14",
+    "2019-12-15",
+    "2019-12-16",
+    "2019-12-17",
+    "2019-12-20",
+    "2020-01-12",
+    "2020-01-13",
+    "2020-01-14",
+    "2020-03-24",
+    "2020-03-25",
+    "2020-03-26",
+    "2020-03-27",
+    "2020-03-28",
+    "2020-03-29",
+    "2020-03-30",
+    "2020-03-31",
+    "2020-04-01"
+  ],
+  "validation_days": [
+    "2019-12-10",
+    "2020-03-23"
+  ],
+  "test_days": [
+    "2019-12-19",
+    "2020-03-18"
+  ],
+  "train_target_per_class": {
+    "0": 625,
+    "1": 625
+  },
+  "train_seconds": 0.15689858404221013,
+  "predict_seconds": 0.010108916962053627,
+  "fixed": {
+    "tn": 731,
+    "fp": 3,
+    "fn": 0,
+    "tp": 2700,
+    "macro_f1": 0.9986984856725407,
+    "tunnel_recall": 1.0,
+    "benign_fpr": 0.004087193460490463,
+    "average_precision": 1.0,
+    "roc_auc": 1.0
+  },
+  "calibrated": {
+    "tn": 734,
+    "fp": 0,
+    "fn": 0,
+    "tp": 2700,
+    "macro_f1": 1.0,
+    "tunnel_recall": 1.0,
+    "benign_fpr": 0.0,
+    "average_precision": 1.0,
+    "roc_auc": 1.0
+  },
+  "validation": {
+    "tn": 1301,
+    "fp": 0,
+    "fn": 0,
+    "tp": 2092,
+    "macro_f1": 1.0,
+    "tunnel_recall": 1.0,
+    "benign_fpr": 0.0,
+    "average_precision": 1.0,
+    "roc_auc": 1.0
+  }
+}

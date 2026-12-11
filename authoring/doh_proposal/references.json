@@ -1,0 +1,37 @@
+[
+  [
+    "1",
+    "Hoffman P, McManus P. DNS Queries over HTTPS (DoH). RFC 8484, 2018.",
+    "https://www.rfc-editor.org/rfc/rfc8484.html"
+  ],
+  [
+    "2",
+    "MontazeriShatoori M, Davidson L, Kaur G, Lashkari A H. Detection of DoH Tunnels using Time-series Classification of Encrypted Traffic. IEEE CyberSciTech, 2020, 63–70. DOI 10.1109/DASC-PICom-CBDCom-CyberSciTech49142.2020.00026.",
+    "https://conferences.computer.org/dasc/pdfs/DASC-PICom-CBDCom-CyberSciTech2020-2UWbBjTopBmrRfcxvYY1Gc/660900a063/660900a063.pdf"
+  ],
+  [
+    "3",
+    "Canadian Institute for Cybersecurity. CIRA-CIC-DoHBrw-2020 数据集官方说明.",
+    "https://www.unb.ca/cic/datasets/dohbrw-2020.html"
+  ],
+  [
+    "4",
+    "Jeřábek K, Hynek K, Ryšavý O. Comparative Analysis of DNS over HTTPS Detectors. Computer Networks, 2024, 247: 110452. DOI 10.1016/j.comnet.2024.110452.",
+    "https://www.fit.vut.cz/research/result/c188647/.en"
+  ],
+  [
+    "5",
+    "Xie R, Cao J, Dong E, et al. Rosetta: Enabling Robust TLS Encrypted Traffic Classification in Diverse Network Environments with TCP-Aware Traffic Augmentation. USENIX Security, 2023, 625–642.",
+    "https://www.usenix.org/conference/usenixsecurity23/presentation/xie"
+  ],
+  [
+    "6",
+    "Yi Y, Hu X, Miao Y, et al. AdaDoHTool: A test-time adaptive framework for identifying DoH tunneling tools with unknown resolvers. Computer Networks, 2026, 288: 112645. DOI 10.1016/j.comnet.2026.112645.",
+    "https://doi.org/10.1016/j.comnet.2026.112645"
+  ],
+  [
+    "7",
+    "Lashkari A H et al. DoHLyzer 与 DoHMeter 项目代码.",
+    "https://github.com/ahlashkari/DoHlyzer"
+  ]
+]

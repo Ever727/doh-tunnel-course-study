@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-01",
+  "TGM": {
+    "doi": "10.3934/era.2026009",
+    "full_text_obtained": true,
+    "pdf_sha256": "310bdfbfaa15bff41f71e3151ba7af1b580e316e06b85f585b0b4b25cc7581e1",
+    "url": "https://www.aimspress.com/aimspress-data/era/2026/1/PDF/era-34-01-009.pdf",
+    "author_code_found": false,
+    "parameter_conflict": "Algorithm/text has 2 transformer layers; Table 3 and experiment prose specify 4; implementation follows Table 3"
+  },
+  "AdaDoHTool": {
+    "doi": "10.1016/j.comnet.2026.112645",
+    "publisher_preview": "https://www.sciencedirect.com/science/article/abs/pii/S1389128626006572",
+    "full_text_obtained": false,
+    "public_code_found": false,
+    "publisher_api_full_view": "AUTHENTICATION_ERROR: Invalid API Key",
+    "openalex": "is_oa false; repository fulltext false",
+    "github_exact_repository_search": "0 results; this does not prove no repository exists",
+    "replication_status": "not completed; self-built public-structure prototype is separately labelled"
+  },
+  "CIRA_PCAP": {
+    "official_entry": "https://cicresearch.ca/CICDataset/DoHBrw-2020/",
+    "access": "Registration required; no fictitious registration was submitted",
+    "public_mirrors_examined": [
+      "Kaggle DoHBrw datasets (statistics only)",
+      "Hugging Face DoHBrw search (no result)",
+      "DoHlyzer example (clump sequences, no TLS records or tool labels)"
+    ],
+    "raw_pcap_obtained": false
+  }
+}

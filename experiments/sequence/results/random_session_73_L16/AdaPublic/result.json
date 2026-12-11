@@ -1,0 +1,313 @@
+{
+  "model": "AdaPublic",
+  "protocol": "random_session",
+  "seed": 73,
+  "length": 16,
+  "train_seconds": 6.89853404200403,
+  "train_counts": [
+    672,
+    81,
+    46
+  ],
+  "validation_counts": [
+    224,
+    27,
+    16
+  ],
+  "test_counts": [
+    224,
+    27,
+    16
+  ],
+  "test": {
+    "accuracy": 0.9962546816479401,
+    "macro_f1": 0.9885049213305553,
+    "weighted_f1": 0.9961984440205546,
+    "per_class_recall": [
+      1.0,
+      1.0,
+      0.9375
+    ],
+    "confusion_matrix": [
+      [
+        224,
+        0,
+        0
+      ],
+      [
+        0,
+        27,
+        0
+      ],
+      [
+        1,
+        0,
+        15
+      ]
+    ]
+  },
+  "validation": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "weighted_f1": 1.0,
+    "per_class_recall": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "confusion_matrix": [
+      [
+        224,
+        0,
+        0
+      ],
+      [
+        0,
+        27,
+        0
+      ],
+      [
+        0,
+        0,
+        16
+      ]
+    ]
+  },
+  "training": {
+    "history": [
+      {
+        "epoch": 1,
+        "loss": 1.1038403631897833,
+        "validation_macro_f1": 0.3041412084181942
+      },
+      {
+        "epoch": 2,
+        "loss": 0.9774424497863378,
+        "validation_macro_f1": 0.3041412084181942
+      },
+      {
+        "epoch": 3,
+        "loss": 0.9149636809757266,
+        "validation_macro_f1": 0.3041412084181942
+      },
+      {
+        "epoch": 4,
+        "loss": 0.8706086858342377,
+        "validation_macro_f1": 0.3041412084181942
+      },
+      {
+        "epoch": 5,
+        "loss": 0.8335464355047415,
+        "validation_macro_f1": 0.3041412084181942
+      },
+      {
+        "epoch": 6,
+        "loss": 0.7971018538606331,
+        "validation_macro_f1": 0.504093567251462
+      },
+      {
+        "epoch": 7,
+        "loss": 0.7649740683420728,
+        "validation_macro_f1": 0.572624984017389
+      },
+      {
+        "epoch": 8,
+        "loss": 0.732759277050725,
+        "validation_macro_f1": 0.6409706173654671
+      },
+      {
+        "epoch": 9,
+        "loss": 0.7021028450194825,
+        "validation_macro_f1": 0.6551724137931035
+      },
+      {
+        "epoch": 10,
+        "loss": 0.6729687308340109,
+        "validation_macro_f1": 0.6551724137931035
+      },
+      {
+        "epoch": 11,
+        "loss": 0.6443774174987449,
+        "validation_macro_f1": 0.6551724137931035
+      },
+      {
+        "epoch": 12,
+        "loss": 0.616683661117124,
+        "validation_macro_f1": 0.9632999464790887
+      },
+      {
+        "epoch": 13,
+        "loss": 0.5894162839882365,
+        "validation_macro_f1": 0.9885049213305553
+      },
+      {
+        "epoch": 14,
+        "loss": 0.5645047350878709,
+        "validation_macro_f1": 1.0
+      },
+      {
+        "epoch": 15,
+        "loss": 0.5401439404905365,
+        "validation_macro_f1": 1.0
+      },
+      {
+        "epoch": 16,
+        "loss": 0.5173196791856548,
+        "validation_macro_f1": 1.0
+      },
+      {
+        "epoch": 17,
+        "loss": 0.49554744310611776,
+        "validation_macro_f1": 1.0
+      },
+      {
+        "epoch": 18,
+        "loss": 0.474876811977322,
+        "validation_macro_f1": 1.0
+      },
+      {
+        "epoch": 19,
+        "loss": 0.45518472727308884,
+        "validation_macro_f1": 1.0
+      },
+      {
+        "epoch": 20,
+        "loss": 0.4366704598535435,
+        "validation_macro_f1": 1.0
+      },
+      {
+        "epoch": 21,
+        "loss": 0.4182758107501664,
+        "validation_macro_f1": 1.0
+      },
+      {
+        "epoch": 22,
+        "loss": 0.40114458093655125,
+        "validation_macro_f1": 1.0
+      },
+      {
+        "epoch": 23,
+        "loss": 0.38499318796194837,
+        "validation_macro_f1": 1.0
+      },
+      {
+        "epoch": 24,
+        "loss": 0.36964244362857374,
+        "validation_macro_f1": 1.0
+      }
+    ],
+    "selected_epoch": 14,
+    "scaling": {
+      "time_mean": 0.01476105023175478,
+      "time_std": 0.021930068731307983,
+      "stats_mean": [
+        0.31804903929597933,
+        0.35496943752635646,
+        363.9433842343133,
+        340.5939041676059,
+        99.82443498679656,
+        75.03059380377996,
+        841.7210739964355,
+        153.69526870221867
+      ],
+      "stats_scale": [
+        0.4066120138962073,
+        0.3283113382465751,
+        201.42277728832892,
+        227.68620083488565,
+        14.313891775140114,
+        14.461711796520303,
+        708.0433579265626,
+        56.909205692431506
+      ]
+    },
+    "parameters": 1254211
+  },
+  "adaptation": {
+    "frozen": {
+      "accuracy": 0.995850622406639,
+      "macro_f1": 0.9876786172670489,
+      "weighted_f1": 0.995784229524808,
+      "per_class_recall": [
+        1.0,
+        1.0,
+        0.9333333333333333
+      ],
+      "confusion_matrix": [
+        [
+          201,
+          0,
+          0
+        ],
+        [
+          0,
+          25,
+          0
+        ],
+        [
+          1,
+          0,
+          14
+        ]
+      ],
+      "updates": 0
+    },
+    "online0": {
+      "accuracy": 0.995850622406639,
+      "macro_f1": 0.9876786172670489,
+      "weighted_f1": 0.995784229524808,
+      "per_class_recall": [
+        1.0,
+        1.0,
+        0.9333333333333333
+      ],
+      "confusion_matrix": [
+        [
+          201,
+          0,
+          0
+        ],
+        [
+          0,
+          25,
+          0
+        ],
+        [
+          1,
+          0,
+          14
+        ]
+      ],
+      "updates": 241
+    },
+    "online10": {
+      "accuracy": 0.995850622406639,
+      "macro_f1": 0.9876786172670489,
+      "weighted_f1": 0.995784229524808,
+      "per_class_recall": [
+        1.0,
+        1.0,
+        0.9333333333333333
+      ],
+      "confusion_matrix": [
+        [
+          201,
+          0,
+          0
+        ],
+        [
+          0,
+          25,
+          0
+        ],
+        [
+          1,
+          0,
+          14
+        ]
+      ],
+      "updates": 237
+    }
+  },
+  "adaptation_warning": "Self-built public-description prototype; not original AdaDoHTool loss or resolver experiment"
+}

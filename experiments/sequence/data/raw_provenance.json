@@ -1,0 +1,28 @@
+{
+  "source": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/88092/DoH-Tunnel-Traffic-HKD.zip",
+  "members": [
+    {
+      "member": "DoH-Pcaps/DoH-Pcaps-48h/dnstt-48h.pcap",
+      "bytes": 261611920,
+      "sha256": "5c10ce67b08a1f131d5e4a062caa2b6d247aec9f3ec2d0ebf975f2aed88bc57d",
+      "crc32_verified": true
+    },
+    {
+      "member": "DoH-Pcaps/DoH-Pcaps-48h/tcp-over-dns-48h.pcap",
+      "bytes": 99839256,
+      "sha256": "0fd83678bab82901bbddacd8b77ae58ea67c93c0053ed330a272250cb2f5a095",
+      "crc32_verified": true
+    },
+    {
+      "member": "DoH-Pcaps/DoH-Pcaps-48h/tuns-48h.pcap",
+      "bytes": 54837992,
+      "sha256": "067c22dae29b2ef684b8a79a0307e69c37113dce22ccb69fe8ca5d3ed7310a63",
+      "crc32_verified": true
+    }
+  ],
+  "excluded": "Hourly captures are duplicate partitions of aggregate captures and are not used as extra samples.",
+  "archive_bytes": 509239055,
+  "archive_sha256": "644219b24ffeca5408addec59b00bac2b3289f0fcaf1170224a2a06c51c50df8",
+  "zip_members": 307,
+  "aggregate_members_verified": 3
+}

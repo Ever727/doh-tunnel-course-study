@@ -1,0 +1,9 @@
+{
+  "hkd_unique_before_overlap_check": 5258,
+  "overlap_with_cira_at_six_decimals": 0,
+  "dnssb_overlap_with_cira_at_six_decimals": 0,
+  "fingerprint_dtype": "float64, rounded to six decimals",
+  "hkd_evaluated": 5258,
+  "dnssb_evaluated": 201,
+  "aggregate": "Mean across 12 source-only models per method; the external sets are reused."
+}

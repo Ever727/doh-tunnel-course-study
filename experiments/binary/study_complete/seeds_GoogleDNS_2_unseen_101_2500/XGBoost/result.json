@@ -1,0 +1,80 @@
+{
+  "experiment": "seeds",
+  "target": "Google DNS",
+  "fold": 2,
+  "setting": "unseen",
+  "seed": 101,
+  "train_per_class": 2500,
+  "model": "XGBoost",
+  "train_rows": 5000,
+  "validation_rows": 3636,
+  "test_rows": 6008,
+  "test_benign": 1736,
+  "test_tunnel": 4272,
+  "threshold": 0.9850980043411255,
+  "train_days": [
+    "2019-12-10",
+    "2019-12-13",
+    "2019-12-19",
+    "2020-01-12",
+    "2020-01-13",
+    "2020-01-14",
+    "2020-03-18",
+    "2020-03-20",
+    "2020-03-21",
+    "2020-03-22",
+    "2020-03-23",
+    "2020-03-25",
+    "2020-03-26",
+    "2020-03-27",
+    "2020-03-28",
+    "2020-03-29",
+    "2020-03-30",
+    "2020-03-31",
+    "2020-04-01"
+  ],
+  "validation_days": [
+    "2019-12-20",
+    "2020-03-19"
+  ],
+  "test_days": [
+    "2019-12-15",
+    "2020-03-24"
+  ],
+  "train_target_per_class": {},
+  "train_seconds": 0.1331876670010388,
+  "predict_seconds": 0.01118804101133719,
+  "fixed": {
+    "tn": 1736,
+    "fp": 0,
+    "fn": 0,
+    "tp": 4272,
+    "macro_f1": 1.0,
+    "tunnel_recall": 1.0,
+    "benign_fpr": 0.0,
+    "average_precision": 1.0,
+    "roc_auc": 1.0
+  },
+  "calibrated": {
+    "tn": 1736,
+    "fp": 0,
+    "fn": 1719,
+    "tp": 2553,
+    "macro_f1": 0.7084909003537398,
+    "tunnel_recall": 0.5976123595505618,
+    "benign_fpr": 0.0,
+    "average_precision": 1.0,
+    "roc_auc": 1.0
+  },
+  "validation": {
+    "tn": 1136,
+    "fp": 0,
+    "fn": 0,
+    "tp": 2500,
+    "macro_f1": 1.0,
+    "tunnel_recall": 1.0,
+    "benign_fpr": 0.0,
+    "average_precision": 0.9999999999999999,
+    "roc_auc": 1.0
+  }
+}

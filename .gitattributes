@@ -1,0 +1,13 @@
+*.npz -text
+*.gz -text
+*.pt -text
+*.joblib -text
+*.docx -text
+*.pptx -text
+*.pdf -text
+*.png -text
+
+# Preserve the exact bytes bound by experiment manifests, including on Windows.
+experiments/** -text
+archive/** -text
+authoring/** -text
